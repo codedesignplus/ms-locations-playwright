@@ -1,0 +1,9 @@
+node_modules/
+test-results/
+playwright-report/
+reports/
+.env
+.env.local
+.settings-cache.json
+package-lock.json
+.env.staging
